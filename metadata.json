@@ -1,0 +1,7 @@
+{
+  "name": "NeuroGamble: The Addicted Brain",
+  "description": "An interactive biological simulation of the brain's neural chemistry during gambling, powered by Gemini 3 Pro (Thinking) and Maps Grounding for support resources.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
